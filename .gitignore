@@ -1,0 +1,5 @@
+_workspace/
+_workspace_prev/
+.claude/settings.json
+.claude/settings.local.json
+*.pdf
